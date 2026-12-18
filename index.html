@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Print Art — Links</title>
+<meta name="description" content="Print Art — Criando ideias, imprimindo soluções. Peça um orçamento pelo WhatsApp, veja o catálogo, a loja na Shopee e o Instagram. Campo Grande/MS, envio para todo o Brasil.">
+<meta name="theme-color" content="#111113">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Print Art">
+<meta property="og:description" content="Criando ideias, imprimindo soluções. Peça pelo WhatsApp ou direct.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 96.07'%3E%3Cpath d='M50.52 0 L0.21 24.84 L50.10 51.14 L99.79 25.05 Z M11.80 79.09 L11.59 47 L33.95 58.80 L35.82 60.46 L37.47 63.77 L36.85 67.91 L34.16 68.74 L15.32 58.80 L15.32 69.15 L34.78 79.71 L39.54 79.92 L43.69 77.85 L46.58 73.71 L47.83 68.74 L47.20 61.08 L44.31 55.28 L38.30 50.10 L0 29.19 L0 72.26 Z M59.63 51.97 L55.90 55.90 L54.04 59.42 L52.59 65.42 L52.59 96.07 L63.15 89.86 L63.15 65.01 L64.60 60.46 L67.91 57.56 L87.78 46.58 L88.82 56.11 L67.49 67.70 L67.29 78.05 L87.37 67.08 L88.82 68.32 L88.61 79.30 L100 72.67 L100 29.19 L65.63 48.03 Z' fill='%23111111' fill-rule='evenodd'/%3E%3Cpath d='M71.01 25.67 L50.10 14.70 L28.99 25.88 L37.06 30.64 L50.52 36.85 Z' fill='%23C8102E'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --preto:#111113;
+    --preto-2:#1a1a1d;
+    --branco:#ffffff;
+    --cinza:#a7a7ad;
+    --vermelho:#e01a2b;
+    --vermelho-escuro:#b30f1f;
+    --borda:rgba(255,255,255,.12);
+    --raio:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    background:
+      radial-gradient(120% 60% at 50% -10%, rgba(224,26,43,.28), rgba(224,26,43,0) 60%),
+      linear-gradient(180deg,#17171a 0%,var(--preto) 45%,#0c0c0e 100%);
+    color:var(--branco);
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:calc(40px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));
+    -webkit-tap-highlight-color:transparent;
+  }
+  main{width:100%;max-width:430px;display:flex;flex-direction:column;align-items:center}
+  .simbolo{
+    width:96px;height:96px;
+    background:var(--branco);
+    border-radius:26px;
+    display:grid;place-items:center;
+    box-shadow:0 18px 40px rgba(0,0,0,.45), inset 0 0 0 1px rgba(0,0,0,.06);
+    border-bottom:3px solid var(--vermelho);
+  }
+  .simbolo svg{width:66px;height:auto;display:block}
+  h1{
+    margin-top:22px;
+    font-size:2.15rem;
+    font-weight:900;
+    letter-spacing:-.02em;
+    line-height:1.05;
+    text-align:center;
+  }
+  h1 .art{color:var(--vermelho)}
+  h1 .ponto{color:var(--vermelho)}
+  .slogan{
+    margin-top:8px;
+    color:var(--cinza);
+    font-size:1rem;
+    text-align:center;
+  }
+  nav{width:100%;margin-top:34px;display:flex;flex-direction:column;gap:14px}
+  a.botao{
+    display:flex;align-items:center;gap:14px;
+    min-height:64px;
+    padding:16px 20px;
+    border-radius:var(--raio);
+    background:rgba(255,255,255,.06);
+    border:1px solid var(--borda);
+    color:var(--branco);
+    text-decoration:none;
+    font-size:1.06rem;
+    font-weight:650;
+    line-height:1.25;
+    transition:transform .14s cubic-bezier(.23,1,.32,1),background .14s ease,border-color .14s ease;
+    user-select:none;
+    -webkit-user-select:none;
+  }
+  a.botao .icone{
+    flex:0 0 auto;
+    width:42px;height:42px;
+    border-radius:13px;
+    display:grid;place-items:center;
+    background:rgba(255,255,255,.09);
+  }
+  a.botao .icone svg{width:22px;height:22px;display:block}
+  a.botao .seta{margin-left:auto;color:var(--cinza);flex:0 0 auto}
+  a.botao .seta svg{width:18px;height:18px;display:block}
+  a.botao:active{transform:scale(.97)}
+  a.botao:focus-visible{
+    outline:3px solid var(--vermelho);
+    outline-offset:3px;
+  }
+  @media (hover:hover){
+    a.botao:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22)}
+    a.botao.principal:hover{background:linear-gradient(180deg,#ef2436,var(--vermelho-escuro))}
+  }
+  a.botao.principal{
+    background:linear-gradient(180deg,var(--vermelho),var(--vermelho-escuro));
+    border-color:rgba(255,255,255,.18);
+    box-shadow:0 14px 30px rgba(224,26,43,.35);
+  }
+  a.botao.principal .icone{background:rgba(255,255,255,.18)}
+  a.botao.principal .seta{color:rgba(255,255,255,.85)}
+  footer{
+    margin-top:auto;
+    padding-top:40px;
+    color:var(--cinza);
+    font-size:.9rem;
+    text-align:center;
+  }
+  .entrada{opacity:0;transform:translateY(10px)}
+  body.pronto .entrada{
+    opacity:1;transform:none;
+    transition:opacity .45s cubic-bezier(.23,1,.32,1),transform .45s cubic-bezier(.23,1,.32,1);
+  }
+  body.pronto .entrada:nth-child(2){transition-delay:.05s}
+  body.pronto .entrada:nth-child(3){transition-delay:.1s}
+  @media (prefers-reduced-motion:reduce){
+    .entrada{opacity:1;transform:none}
+    body.pronto .entrada{transition:none}
+    a.botao{transition:none}
+    a.botao:active{transform:none}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="simbolo entrada" aria-hidden="true">
+    <svg viewBox="0 0 100 96.07" role="img" aria-label="Símbolo da Print Art">
+      <path d="M50.52 0.00 L0.21 24.84 L50.10 51.14 L99.79 25.05 L50.52 0.00 Z M50.72 10.35 L79.50 25.26 L79.50 26.29 L51.14 41.82 L49.69 42.03 L20.91 26.50 L20.70 25.26 L50.72 10.35 Z M11.80 79.09 L11.59 47.00 L12.84 46.79 L33.95 58.80 L35.82 60.46 L37.47 63.77 L36.85 67.91 L35.82 68.74 L34.16 68.74 L15.32 58.80 L15.32 69.15 L34.78 79.71 L39.54 79.92 L43.69 77.85 L46.58 73.71 L47.83 68.74 L47.20 61.08 L44.31 55.28 L38.30 50.10 L0.00 29.19 L0.00 72.26 L11.80 79.09 Z M59.63 51.97 L55.90 55.90 L54.04 59.42 L52.59 65.42 L52.59 96.07 L63.15 89.86 L63.15 65.01 L64.60 60.46 L67.91 57.56 L87.78 46.58 L88.82 46.79 L88.82 56.11 L67.49 67.70 L67.29 78.05 L87.37 67.08 L88.41 67.08 L88.82 68.32 L88.61 79.30 L100.00 72.67 L100.00 29.19 L65.63 48.03 L59.63 51.97 Z" fill="#111111" fill-rule="evenodd"/>
+      <path d="M71.01 25.67 L50.10 14.70 L28.99 25.88 L37.06 30.64 L50.52 36.85 L71.01 25.67 Z" fill="#C8102E" fill-rule="evenodd"/>
+    </svg>
+  </div>
+
+  <h1 class="entrada">Print <span class="art">Art</span><span class="ponto">.</span></h1>
+  <p class="slogan entrada">Criando ideias, imprimindo soluções.</p>
+
+  <nav aria-label="Links da Print Art">
+    <a class="botao principal" href="https://wa.me/5567996567255?text=Oi!%20Vim%20do%20Instagram%20da%20Print%20Art%20e%20quero%20um%20or%C3%A7amento" target="_blank" rel="noopener">
+      <span class="icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </span>
+      Pedir orçamento no WhatsApp
+      <span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="botao" href="https://wa.me/c/5567996567255" target="_blank" rel="noopener">
+      <span class="icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      </span>
+      Ver catálogo no WhatsApp
+      <span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="botao" href="https://shopee.com.br/printart241" target="_blank" rel="noopener">
+      <span class="icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h15l-1.5 9h-12z"/><path d="M6 7 5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg>
+      </span>
+      Loja na Shopee
+      <span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span>
+    </a>
+
+    <a class="botao" href="https://instagram.com/printart.oficial" target="_blank" rel="noopener">
+      <span class="icone" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor" stroke="none"/></svg>
+      </span>
+      Instagram
+      <span class="seta" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></span>
+    </a>
+  </nav>
+</main>
+
+<footer>Campo Grande/MS · envio para todo o Brasil</footer>
+
+<script>
+  // Entrada suave da página (desligada automaticamente para quem prefere menos movimento, via CSS).
+  requestAnimationFrame(function () {
+    document.body.classList.add('pronto');
+  });
+</script>
+</body>
+</html>
